@@ -84,21 +84,10 @@ All development must comply with the project constitution at `.specify/memory/co
 - Development workflow
 - Governance rules
 
-## Contributing
-
-1. All changes must go through pull requests
-2. Tests must be written before implementation (TDD)
-3. Code reviews must verify constitution compliance
-4. Breaking changes require major version bump
-
 ## Versioning
 
 Follows semantic versioning (MAJOR.MINOR.PATCH):
 - **MAJOR**: Breaking API changes
 - **MINOR**: Backward-compatible features
 - **PATCH**: Bug fixes
-
-## License
-
-[Add license information]
 
