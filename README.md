@@ -1,5 +1,7 @@
 # JIRA Summary Service
 
+${{ values.textInput }}
+
 A service for generating summaries from JIRA data, designed to be consumed by multiple clients including Slack apps, web applications, and CLI tools.
 
 ## Prerequisites
